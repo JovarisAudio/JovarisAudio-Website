@@ -4,7 +4,9 @@ import {releasedProducts,publicCatalog,hasMacApps} from './catalog.mjs';
 import {published,categories,validateArchive,validateRoutes} from './archive.mjs';
 import {contentIndex} from './content-language.mjs';
 export async function siteData(){
- const journalIndex=contentIndex(await getCollection('journal'));
+ // Drafts are available only in an explicit local editorial preview.
+ const journalEntries=await getCollection('journal');
+ const journalIndex=contentIndex(process.env.PREVIEW_JOURNAL_DRAFTS==='true'?journalEntries.map(e=>({...e,data:{...e.data,draft:false}})):journalEntries);
  const musicIndex=contentIndex(await getCollection('music'));
  const journal=published(journalIndex.originals),music=published(musicIndex.originals);
  validateArchive([...journal,...music],publicCatalog,music);validateRoutes(journalIndex.all,musicIndex.all);
