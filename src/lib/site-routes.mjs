@@ -7,7 +7,8 @@ export async function siteData(){
  // Drafts are available only in an explicit local editorial preview.
  const journalEntries=await getCollection('journal');
  const journalIndex=contentIndex(process.env.PREVIEW_JOURNAL_DRAFTS==='true'?journalEntries.map(e=>({...e,data:{...e.data,draft:false}})):journalEntries);
- const musicIndex=contentIndex(await getCollection('music'));
+ const musicEntries=await getCollection('music');
+ const musicIndex=contentIndex(process.env.PREVIEW_JOURNAL_DRAFTS==='true'?musicEntries.map(e=>({...e,data:{...e.data,draft:false}})):musicEntries);
  const journal=published(journalIndex.originals),music=published(musicIndex.originals);
  validateArchive([...journal,...music],publicCatalog,music);validateRoutes(journalIndex.all,musicIndex.all);
  const fixed=['music','journal','journal/series','software','software/chaijegop','software/audio-plugins','software/downloads','software/manuals','software/release-notes','software/beta-testing',tuck.path,'support','about',...Object.keys(categories).map(k=>'journal/category/'+k)];
