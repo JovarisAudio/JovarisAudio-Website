@@ -259,3 +259,5 @@
 
 /* Playlist artwork preserves faces and hands on narrow screens. */
 .music-grid .music-cover{aspect-ratio:16/9;object-fit:contain;background:transparent}
+
+.journal-figure{margin:32px 0}.journal-figure a{display:block;cursor:zoom-in}.journal-figure img{display:block;width:100%;height:auto}.journal-figure figcaption{font-size:13px;line-height:1.7;color:var(--muted);margin-top:10px}.journal-list-cover{display:block;width:100%;height:auto;margin:0 0 20px;border-radius:6px}
