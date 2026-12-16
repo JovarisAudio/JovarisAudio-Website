@@ -261,3 +261,10 @@
 .music-grid .music-cover{aspect-ratio:16/9;object-fit:contain;background:transparent}
 
 .journal-figure{margin:32px 0}.journal-figure a{display:block;cursor:zoom-in}.journal-figure img{display:block;width:100%;height:auto}.journal-figure figcaption{font-size:13px;line-height:1.7;color:var(--muted);margin-top:10px}.journal-list-cover{display:block;width:100%;height:auto;margin:0 0 20px;border-radius:6px}
+
+/* Keep the complete artwork, including its embedded title, at every viewport width. */
+.music-hero{display:block;min-height:0;padding:0;background:#0b1928!important;color:#f2e5ce}
+.music-hero::before{display:none}
+.music-hero-artwork{display:block;width:100%;height:auto}
+.music-hero>div{position:relative;padding:30px 38px}
+@media(max-width:700px){.music-hero{min-height:0;padding:0}.music-hero>div{padding:22px 24px}}
