@@ -6,9 +6,10 @@ draft: false
 language: "ko"
 original_language: "ko"
 type: "playlist"
+related_journal: "ssl-focusrite-christmas-cafe-jazz-vol-5"
 tags: ["christmas-cafe-jazz"]
-cover: "/images/music/christmas-cafe-jazz-vol-5.jpg"
-cover_alt: "선글라스를 낀 산타가 커피를 들고 루돌프와 눈 쌓인 로마 거리를 걷는 공식 영상 커버"
+cover: "/images/journal/ssl-focusrite-christmas-cafe-jazz-vol-5/rome.png"
+cover_alt: "햇살 비치는 눈 쌓인 로마 거리에서 선글라스를 끼고 커피를 든 산타와 빨간 코의 루돌프가 나란히 스키핑하는 모습"
 streaming: [{"label": "유튜브에서 듣기", "url": "https://youtu.be/h1RTcRTDyQs"}]
 ---
 
@@ -29,3 +30,5 @@ Stem mixing by Jovaris Audio.
 Mixed in Pro Tools.
 
 [Vol. 1–3 아홉 곡 합본](../christmas-cafe-jazz-nine-tracks/)
+
+[작업기 읽기](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5/)

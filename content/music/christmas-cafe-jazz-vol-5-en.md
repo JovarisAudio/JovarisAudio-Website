@@ -6,9 +6,10 @@ draft: false
 language: "en"
 original_language: "ko"
 type: "playlist"
+related_journal: "ssl-focusrite-christmas-cafe-jazz-vol-5-en"
 tags: ["christmas-cafe-jazz"]
-cover: "/images/music/christmas-cafe-jazz-vol-5.jpg"
-cover_alt: "Official video cover with Santa in sunglasses holding coffee alongside Rudolph on a snowy street in Rome"
+cover: "/images/journal/ssl-focusrite-christmas-cafe-jazz-vol-5/rome.png"
+cover_alt: "Santa in sunglasses, coffee in hand, skipping alongside Rudolph on a sunny, snow-covered street in Rome"
 streaming: [{"label": "Listen on YouTube", "url": "https://youtu.be/h1RTcRTDyQs"}]
 translation_of: "christmas-cafe-jazz-vol-5"
 translation_reviewed: true
@@ -31,3 +32,5 @@ Stem mixing by Jovaris Audio.
 Mixed in Pro Tools.
 
 [Vol. 1–3 nine-track collection](../christmas-cafe-jazz-nine-tracks-en/)
+
+[Read the journal](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5-en/)
