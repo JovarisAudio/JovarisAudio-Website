@@ -32,3 +32,5 @@ Mixed in Pro Tools.
 [Vol. 1–3 아홉 곡 합본](../christmas-cafe-jazz-nine-tracks/)
 
 [작업기 읽기](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5/)
+
+[Christmas Café Jazz Vol. 6 →](../christmas-cafe-jazz-vol-6/)

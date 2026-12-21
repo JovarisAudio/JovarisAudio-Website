@@ -34,3 +34,5 @@ Mixed in Pro Tools.
 [Vol. 1–3 nine-track collection](../christmas-cafe-jazz-nine-tracks-en/)
 
 [Read the journal](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5-en/)
+
+[Christmas Café Jazz Vol. 6 →](../christmas-cafe-jazz-vol-6-en/)
