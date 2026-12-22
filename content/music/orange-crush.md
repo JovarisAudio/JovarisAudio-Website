@@ -12,7 +12,7 @@ seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
 social_title: "Orange Crush"
 social_description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
-type: "project"
+type: "playlist"
 featured: true
 related_journal: "orange-crush-kangaroo-lemonade"
 ---

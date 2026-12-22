@@ -12,7 +12,7 @@ seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
 social_title: "Orange Crush"
 social_description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
-type: "project"
+type: "playlist"
 featured: true
 related_journal: "orange-crush-kangaroo-lemonade-en"
 translation_of: "orange-crush"
