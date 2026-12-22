@@ -271,3 +271,6 @@
 
 /* Keep the home Music artwork and cards in separate flow rows. */
 .home-music-panel .music-landscape-motto{position:static;max-width:none;margin:22px 0 30px;font-size:24px}.home-music-panel .music-landscape-motto span{margin-top:6px}.home-music-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.home-music-card{min-width:0;overflow:hidden;border-radius:10px;background:#faf9f6;border:1px solid #d9dedf}.home-music-cover{display:block}.home-music-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#e9e5dc}.home-music-copy{padding:22px}.home-music-copy h3{font-size:24px;line-height:1.35;margin:0 0 12px}.home-music-copy p{font-size:16px;line-height:1.7;margin:0 0 18px;color:#64707c}.home-music-listen{font-size:16px;font-weight:600}.home-music-panel .section-head{gap:16px}.home-music-panel .section-head h2{color:#fff0d2;text-shadow:0 1px 3px #443521b3}@media(max-width:700px){.home-music-grid{grid-template-columns:1fr;gap:20px}.home-music-panel .music-landscape-motto{font-size:21px;margin:18px 0 24px}.home-music-copy{padding:18px}.home-music-copy h3{font-size:22px}.music-link-waveform{display:none}}
+
+/* Preserve all four panels of the Orange Crush series artwork. */
+.featured-music .music-cover[src*="/orange-crush/"]{aspect-ratio:auto;height:auto;object-fit:contain}
