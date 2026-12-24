@@ -35,3 +35,5 @@ Running time: approximately 11 minutes 37 seconds
 [Read the journal](../../journal/christmas-jazz-sixth-playlist-vol-6-en/)
 
 [← Christmas Café Jazz Vol. 5](../christmas-cafe-jazz-vol-5-en/)
+
+[Christmas Café Jazz Vol.7 →](../christmas-cafe-jazz-vol-7-en/)

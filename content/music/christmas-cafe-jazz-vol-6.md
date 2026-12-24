@@ -33,3 +33,5 @@ tags: ["christmas-cafe-jazz"]
 [작업기 읽기](../../journal/christmas-jazz-sixth-playlist-vol-6/)
 
 [← Christmas Café Jazz Vol. 5](../christmas-cafe-jazz-vol-5/)
+
+[Christmas Café Jazz Vol.7 →](../christmas-cafe-jazz-vol-7/)
