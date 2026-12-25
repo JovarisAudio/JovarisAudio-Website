@@ -123,3 +123,5 @@ Music generated with Suno AI
 Mixing & Mastering by Jovaris Audio
 
 Artwork generated with AI
+
+[다음 작업기 · Vol.8 →](../one-last-christmas-vol-8/)

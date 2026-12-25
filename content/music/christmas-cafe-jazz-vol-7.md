@@ -40,3 +40,5 @@ Music generated with Suno AI
 Mixing & Mastering by Jovaris Audio
 
 Artwork generated with AI
+
+[Christmas Café Jazz Vol.8 →](../christmas-cafe-jazz-vol-8/)
