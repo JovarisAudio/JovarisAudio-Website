@@ -274,3 +274,5 @@
 
 /* Preserve all four panels of the Orange Crush series artwork. */
 .featured-music .music-cover[src*="/orange-crush/"]{aspect-ratio:auto;height:auto;object-fit:contain}
+@media(max-width:370px){footer>div{display:flex;flex-wrap:wrap;gap:8px;overflow-wrap:anywhere} footer>div a{margin-right:0;white-space:normal}}
+img[src*="/images/iac-"]{max-width:100%;height:auto}
