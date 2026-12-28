@@ -21,6 +21,10 @@ related_journal: "i-almost-called-you-mixing-en"
 
 *Dear December #01 · English*
 
+<div class="journal-video"><iframe src="https://www.youtube-nocookie.com/embed/QlYw3ABlyrY" title="I Almost Called You · Dear December" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+[Listen to the full song](https://youtu.be/QlYw3ABlyrY) · [Dear December playlist](https://www.youtube.com/playlist?list=PLL3uffSpcMyo)
+
 On the last night of December, he walks through the neighborhood where his ex used to live. He says it was on his way home, although it was quite a detour.
 
 The place they used to visit together has been painted blue. He stands outside for a while, wondering about the little things he no longer knows.

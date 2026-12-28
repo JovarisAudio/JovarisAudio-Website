@@ -19,6 +19,10 @@ related_journal: "i-almost-called-you-mixing"
 
 *Dear December #01*
 
+<div class="journal-video"><iframe src="https://www.youtube-nocookie.com/embed/QlYw3ABlyrY" title="I Almost Called You · Dear December" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+[전곡 듣기](https://youtu.be/QlYw3ABlyrY) · [Dear December 재생목록](https://www.youtube.com/playlist?list=PLL3uffSpcMyo)
+
 헤어진 연인이 살던 동네를 지나 집으로 돌아갑니다. 사실은 꽤 돌아가야 하는 길입니다.
 
 둘이 자주 가던 곳은 파란색으로 다시 칠해져 있습니다. 그 앞에 잠시 서서 헤어진 뒤로 알 수 없게 된 사소한 일들을 궁금해합니다.
