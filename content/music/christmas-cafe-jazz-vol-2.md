@@ -4,7 +4,7 @@ date: "2026-12-07"
 draft: false
 language: "ko"
 original_language: "ko"
-type: "playlist"
+type: "album"
 description: "〈Jingle Jive〉, 〈Jingle Stroll〉, 〈A Carol on Tiptoe〉를 한 영상에 담았습니다. Jovaris Audio의 두 번째 크리스마스 카페 재즈 모음입니다."
 tags: ["christmas-cafe-jazz"]
 cover: "/images/christmas-cafe-jazz-vol-2.png"
@@ -17,3 +17,6 @@ streaming: [{"label": "유튜브에서 듣기", "url": "https://youtu.be/Vapm8Mm
 [작업기 읽기](../../journal/christmas-cafe-jazz-vol-2-mixing/)
 
 수록곡: Jingle Jive · Jingle Stroll · A Carol on Tiptoe
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

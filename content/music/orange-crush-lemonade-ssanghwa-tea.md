@@ -33,3 +33,6 @@ YouTube 공개일: 2026-12-22 · 사이트 게시일: 2026-12-22
 - DAW — Pro Tools
 - Visuals — AI generated
 - Video Editing — DaVinci Resolve
+
+
+[공식 시리즈 재생목록](../orange-crush/)

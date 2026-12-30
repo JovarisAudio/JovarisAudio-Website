@@ -1,7 +1,7 @@
 ---
 title: "Christmas Around the Corner | Christmas Café Jazz Vol.7"
 description: "Christmas Café Jazz Vol.7 in snowy Montmartre: four tracks, from A Little Christmas Detour to Christmas Swing in Montmartre, in approximately 11 minutes 43 seconds."
-type: "playlist"
+type: "album"
 featured: true
 related_journal: "christmas-around-the-corner-vol-7-en"
 seo_title: "Christmas Around the Corner | Christmas Café Jazz Vol.7 | Jovaris Audio"
@@ -44,3 +44,6 @@ Mixing & Mastering by Jovaris Audio
 Artwork generated with AI
 
 [Christmas Café Jazz Vol.8 →](../christmas-cafe-jazz-vol-8-en/)
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

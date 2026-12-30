@@ -1,3 +1,4 @@
+import {validateMusicPublication} from './music-publication.mjs';
 import {tuck} from '../data/tuck.mjs';
 import {getCollection} from 'astro:content';
 import {releasedProducts,publicCatalog,hasMacApps} from './catalog.mjs';
@@ -10,6 +11,7 @@ export async function siteData(){
  const musicEntries=await getCollection('music');
  const musicIndex=contentIndex(process.env.PREVIEW_JOURNAL_DRAFTS==='true'?musicEntries.map(e=>({...e,data:{...e.data,draft:false}})):musicEntries);
  const journal=published(journalIndex.originals),music=published(musicIndex.originals);
+ validateMusicPublication(music,musicIndex,journalIndex);
  validateArchive([...journal,...music],publicCatalog,music);validateRoutes(journalIndex.all,musicIndex.all);
  const fixed=['music','journal','journal/series','software','software/chaijegop','software/audio-plugins','software/downloads','software/manuals','software/release-notes','software/beta-testing',tuck.path,'support','about',...Object.keys(categories).map(k=>'journal/category/'+k)];
  if(hasMacApps)fixed.push('software/macos-apps');

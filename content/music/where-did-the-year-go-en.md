@@ -3,7 +3,7 @@ title: "Where Did the Year Go?"
 description: "A quiet moment at home at the end of a busy year. Listen to the third song in Dear December by Jovaris Audio, with English lyrics on screen."
 language: "en"
 original_language: "ko"
-date: "2026-12-29"
+date: "2026-12-29T12:50:46Z"
 tags: ["dear-december"]
 seo_title: "Where Did the Year Go? | Dear December #03 · Jovaris Audio"
 social_title: "Where Did the Year Go?"
@@ -17,6 +17,7 @@ translation_reviewed: true
 type: "single"
 featured: true
 related_journal: "dear-december-02-03-downmixer-en"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/kbtRdPYs_Vc"}]
 ---
 
 Dear December #03 · Jovaris Audio
@@ -43,3 +44,6 @@ Where Did the Year Go? is the third song in Dear December, a year-end series by 
 [Read the Journal](https://jovarisaudio.github.io/JovarisAudio-Website/journal/dear-december-02-03-downmixer-en/)
 
 [#01 I Almost Called You](https://jovarisaudio.github.io/JovarisAudio-Website/music/i-almost-called-you-en/)
+
+
+[Official series playlist](../dear-december-en/)

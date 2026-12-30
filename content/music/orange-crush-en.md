@@ -6,8 +6,8 @@ language: "en"
 original_language: "ko"
 description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
 tags: ["orange-crush"]
-cover: "/images/music/orange-crush/kangaroo-comic.png"
-cover_alt: "Four diagonal comic-book panels featuring a kangaroo in a burgundy suit and gold glasses, red boxing gloves and a romance"
+cover: "/images/music/playlists/orange-crush.webp"
+cover_alt: "Kangaroo comic-book cover of the official Orange Crush YouTube playlist"
 seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
 social_title: "Orange Crush"
@@ -17,6 +17,7 @@ featured: true
 related_journal: "orange-crush-kangaroo-lemonade-en"
 translation_of: "orange-crush"
 translation_reviewed: true
+streaming: [{"label": "YouTube playlist", "url": "https://www.youtube.com/playlist?list=PLMYYhMKaSHgQ"}]
 ---
 
 Love songs, apparently.
@@ -46,3 +47,15 @@ YouTube release: December 22, 2026 · Published on this site: December 22, 2026
 - DAW — Pro Tools
 - Visuals — AI generated
 - Video Editing — DaVinci Resolve
+
+
+## Videos in this playlist
+
+This is a count of public videos, including Shorts and compilations, rather than unique songs.
+
+1. [시선은 뒤로 하고, 내 길만 걷는다 🥊 섹시걸 캥거루 | Orange Crush](https://youtu.be/MFOieoIatvY)
+2. [You’re Lemonade, I’m Ssanghwa Tea 🍋 너는 레모네이드 나는 쌍화차 #Shorts](https://youtu.be/5RrhPi22d84)
+3. [Big hips, big jump, big attitude 🥊 Sexy Girl Kangaroo #Shorts](https://youtu.be/z5fMj17P3-4)
+4. [You’re Lemonade, I’m Ssanghwa Tea 🍋 레모네이드와 쌍화차 | Orange Crush](https://youtu.be/U8capdRZucc) · [Music page](../orange-crush-lemonade-ssanghwa-tea-en/)
+5. [뒤를 보면? 투펀치 🥊 섹시걸 캥거루 (Korean Ver.) | Orange Crush](https://youtu.be/Fp_-g7u9OR8) · [Music page](../orange-crush-sexy-girl-kangaroo-korean-en/)
+6. [She’s Got a Pouch and a Punch 🥊 Sexy Girl Kangaroo | Orange Crush](https://youtu.be/BaFsk1Kv0ng) · [Music page](../orange-crush-sexy-girl-kangaroo-en/)

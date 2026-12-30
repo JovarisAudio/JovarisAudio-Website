@@ -3,7 +3,7 @@ title: "The Last Train of the Year"
 description: "A window seat and a few stops left on the last train of the year. Dear December #04 by Jovaris Audio."
 language: "en"
 original_language: "ko"
-date: "2026-12-30"
+date: "2026-12-30T14:19:40Z"
 tags: ["dear-december"]
 seo_title: "The Last Train of the Year | Jazz Pop · Dear December | Jovaris Audio"
 social_title: "The Last Train of the Year"
@@ -17,6 +17,7 @@ translation_reviewed: true
 type: "single"
 featured: true
 related_journal: "dear-december-04-05-stereo-vocals-en"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/i2Xr-UEWIzo"}]
 ---
 
 Dear December #04
@@ -46,3 +47,6 @@ Music generated with Suno. Mixed by Jovaris Audio.
 [#03 Where Did the Year Go?](https://jovarisaudio.github.io/JovarisAudio-Website/music/where-did-the-year-go-en/)
 
 [#05 The Last Dance of December](https://jovarisaudio.github.io/JovarisAudio-Website/music/the-last-dance-of-december-en/)
+
+
+[Official series playlist](../dear-december-en/)

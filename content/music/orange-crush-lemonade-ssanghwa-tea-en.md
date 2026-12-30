@@ -35,3 +35,6 @@ She has ssanghwa tea; he has lemonade. She reads the menu, then chooses him.
 - DAW — Pro Tools
 - Visuals — AI generated
 - Video Editing — DaVinci Resolve
+
+
+[Official series playlist](../orange-crush-en/)

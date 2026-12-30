@@ -3,20 +3,21 @@ title: "The Last Dance of December"
 description: "Two strangers share the last table for two on the last night of December. Dear December #05 by Jovaris Audio."
 language: "en"
 original_language: "ko"
-date: "2026-12-30"
+date: "2026-12-30T14:23:52Z"
 tags: ["dear-december"]
 seo_title: "The Last Dance of December | Jazz Waltz · Dear December | Jovaris Audio"
 social_title: "The Last Dance of December"
 seo_description: "Two strangers share the last table for two on the last night of December. Dear December #05 by Jovaris Audio."
 social_description: "Two strangers share the last table for two on the last night of December. Dear December #05 by Jovaris Audio."
-cover: "/images/jovaris-channel.png"
-cover_alt: "Jovaris Audio"
+cover: "/images/music/playlists/the-last-dance-of-december.webp"
+cover_alt: "Official video cover for The Last Dance of December"
 draft: false
 translation_of: "the-last-dance-of-december"
 translation_reviewed: true
 type: "single"
 featured: true
 related_journal: "dear-december-04-05-stereo-vocals-en"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/sBo6ZPjL0yI"}]
 ---
 
 Dear December #05
@@ -46,3 +47,6 @@ Music generated with Suno. Mixed by Jovaris Audio.
 [#03 Where Did the Year Go?](https://jovarisaudio.github.io/JovarisAudio-Website/music/where-did-the-year-go-en/)
 
 [#04 The Last Train of the Year](https://jovarisaudio.github.io/JovarisAudio-Website/music/the-last-train-of-the-year-en/)
+
+
+[Official series playlist](../dear-december-en/)

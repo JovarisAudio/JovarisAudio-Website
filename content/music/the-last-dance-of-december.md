@@ -3,18 +3,19 @@ title: "The Last Dance of December"
 description: "12월의 마지막 저녁, 호텔 식당의 마지막 2인석을 나눠 앉은 두 사람. 조바리스 오디오의 연말 재즈 시리즈 Dear December 마지막 곡."
 language: "ko"
 original_language: "ko"
-date: "2026-12-30"
+date: "2026-12-30T14:23:52Z"
 tags: ["dear-december"]
 seo_title: "왜 혼자 왔는지는 묻지 않았다 | The Last Dance of December | Jovaris Audio"
 social_title: "The Last Dance of December"
 seo_description: "12월의 마지막 저녁, 호텔 식당의 마지막 2인석을 나눠 앉은 두 사람. 조바리스 오디오의 연말 재즈 시리즈 Dear December 마지막 곡."
 social_description: "12월의 마지막 저녁, 호텔 식당의 마지막 2인석을 나눠 앉은 두 사람. 조바리스 오디오의 연말 재즈 시리즈 Dear December 마지막 곡."
-cover: "/images/jovaris-channel.png"
-cover_alt: "Jovaris Audio"
+cover: "/images/music/playlists/the-last-dance-of-december.webp"
+cover_alt: "The Last Dance of December 공식 영상 커버"
 draft: false
 type: "single"
 featured: true
 related_journal: "dear-december-04-05-stereo-vocals"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/sBo6ZPjL0yI"}]
 ---
 
 Dear December #05
@@ -44,3 +45,6 @@ Suno 생성 음원 · 믹싱 Jovaris Audio
 [#03 Where Did the Year Go?](https://jovarisaudio.github.io/JovarisAudio-Website/music/where-did-the-year-go/)
 
 [#04 The Last Train of the Year](https://jovarisaudio.github.io/JovarisAudio-Website/music/the-last-train-of-the-year/)
+
+
+[공식 시리즈 재생목록](../dear-december/)

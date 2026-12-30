@@ -5,7 +5,7 @@ description: "The third Christmas Café Jazz video, also included in the previou
 draft: false
 language: "en"
 original_language: "ko"
-type: "playlist"
+type: "album"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/music/christmas-cafe-jazz-vol-3.jpg"
 cover_alt: "Children playing on a snowy street with Christmas decorations"
@@ -22,3 +22,6 @@ The third Christmas Café Jazz video, also included in the previously released n
 [Read the journal](../../journal/christmas-jazz-suno-supresser-en/)
 
 [Vol. 1–3 nine-track collection](../christmas-cafe-jazz-nine-tracks-en/)
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

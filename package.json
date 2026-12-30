@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/music-publication-qa.mjs",
     "preview": "astro preview",
     "test": "node --test tests/*.test.mjs",
     "qa": "node scripts/qa.mjs",
@@ -14,7 +14,9 @@
     "publication:qa": "node scripts/publication-qa.mjs",
     "globalization:qa": "node scripts/globalization-qa.mjs",
     "globalization:content:qa": "node scripts/globalization-content-qa.mjs",
-    "globalization:seo:qa": "node scripts/globalization-seo-qa.mjs"
+    "globalization:seo:qa": "node scripts/globalization-seo-qa.mjs",
+    "music:qa": "node scripts/music-publication-qa.mjs",
+    "music:release:qa": "REQUIRE_MUSIC_INVENTORY=1 node scripts/music-publication-qa.mjs"
   },
   "dependencies": {
     "astro": "^5.16.0",

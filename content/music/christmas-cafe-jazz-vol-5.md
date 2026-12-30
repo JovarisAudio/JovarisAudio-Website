@@ -5,7 +5,7 @@ description: "SSL과 Focusrite SC를 사용해 Suno 스템을 Pro Tools에서 �
 draft: false
 language: "ko"
 original_language: "ko"
-type: "playlist"
+type: "album"
 related_journal: "ssl-focusrite-christmas-cafe-jazz-vol-5"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/journal/ssl-focusrite-christmas-cafe-jazz-vol-5/rome.png"
@@ -34,3 +34,6 @@ Mixed in Pro Tools.
 [작업기 읽기](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5/)
 
 [Christmas Café Jazz Vol. 6 →](../christmas-cafe-jazz-vol-6/)
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

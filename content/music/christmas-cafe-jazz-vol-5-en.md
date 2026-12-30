@@ -5,7 +5,7 @@ description: "Three Christmas jazz tracks mixed from Suno stems in Pro Tools wit
 draft: false
 language: "en"
 original_language: "ko"
-type: "playlist"
+type: "album"
 related_journal: "ssl-focusrite-christmas-cafe-jazz-vol-5-en"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/journal/ssl-focusrite-christmas-cafe-jazz-vol-5/rome.png"
@@ -36,3 +36,6 @@ Mixed in Pro Tools.
 [Read the journal](../../journal/ssl-focusrite-christmas-cafe-jazz-vol-5-en/)
 
 [Christmas Café Jazz Vol. 6 →](../christmas-cafe-jazz-vol-6-en/)
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

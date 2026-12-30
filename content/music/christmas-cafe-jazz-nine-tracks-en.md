@@ -5,7 +5,7 @@ description: "A continuous collection of the nine previously released tracks fro
 draft: false
 language: "en"
 original_language: "ko"
-type: "playlist"
+type: "album"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/journal/christmas-jazz-suno-supresser/nine-tracks-cover.jpg"
 cover_alt: "Christmas Café Jazz Vol. 1–3 · official nine-track collection video cover"
@@ -22,3 +22,6 @@ A continuous collection of the nine previously released tracks from Christmas Ca
 [Read the journal](../../journal/christmas-jazz-suno-supresser-en/)
 
 [Vol. 1](../christmas-cafe-jazz-vol-1-en/) · [Vol. 2](../christmas-cafe-jazz-vol-2-en/) · [Vol. 3](https://youtu.be/4IJLuEgwivA)
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

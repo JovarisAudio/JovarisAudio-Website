@@ -5,7 +5,7 @@ description: "Christmas Café Jazz의 세 번째 영상입니다. 앞서 공개�
 draft: false
 language: "ko"
 original_language: "ko"
-type: "playlist"
+type: "album"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/music/christmas-cafe-jazz-vol-3.jpg"
 cover_alt: "크리스마스 장식이 있는 눈 쌓인 거리에서 뛰노는 아이들"
@@ -20,3 +20,6 @@ Christmas Café Jazz의 세 번째 영상입니다. 앞서 공개한 아홉 곡 
 [작업기 읽기](../../journal/christmas-jazz-suno-supresser/)
 
 [Vol. 1–3 아홉 곡 합본](../christmas-cafe-jazz-nine-tracks/)
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

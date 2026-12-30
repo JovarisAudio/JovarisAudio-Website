@@ -3,7 +3,7 @@ title: "When Big Ben Strikes Twelve"
 description: "자정 1분 전, 빅벤을 바라보며 함께 숫자를 세는 사람들. 조바리스 오디오의 연말 시리즈 Dear December 두 번째 곡입니다."
 language: "ko"
 original_language: "ko"
-date: "2026-12-29"
+date: "2026-12-29T12:46:40Z"
 tags: ["dear-december"]
 seo_title: "런던 빅벤의 새해 카운트다운 | When Big Ben Strikes Twelve · Jovaris Audio"
 social_title: "When Big Ben Strikes Twelve"
@@ -15,6 +15,7 @@ draft: false
 type: "single"
 featured: true
 related_journal: "dear-december-02-03-downmixer"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/7zEb83kApaM"}]
 ---
 
 Dear December #02 · Jovaris Audio
@@ -38,3 +39,6 @@ Dear December #02 · Jovaris Audio
 [두 곡 작업기](https://jovarisaudio.github.io/JovarisAudio-Website/journal/dear-december-02-03-downmixer/)
 
 [#01 I Almost Called You](https://jovarisaudio.github.io/JovarisAudio-Website/music/i-almost-called-you/)
+
+
+[공식 시리즈 재생목록](../dear-december/)

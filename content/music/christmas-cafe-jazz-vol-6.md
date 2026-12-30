@@ -1,7 +1,7 @@
 ---
 title: "Santa’s Christmas Party | Christmas Café Jazz Vol. 6"
 description: "산타가 피아노를, 루돌프가 슬레이 벨을 맡은 Christmas Café Jazz 여섯 번째 모음입니다. 네 곡을 최종 트랙 순서로 담았습니다."
-type: "playlist"
+type: "album"
 related_journal: "christmas-jazz-sixth-playlist-vol-6"
 seo_title: "Santa’s Christmas Party | Christmas Café Jazz Vol. 6 | Jovaris Audio"
 seo_description: "산타가 피아노를, 루돌프가 슬레이 벨을 맡은 Christmas Café Jazz 여섯 번째 모음입니다. 네 곡을 최종 트랙 순서로 담았습니다."
@@ -35,3 +35,6 @@ tags: ["christmas-cafe-jazz"]
 [← Christmas Café Jazz Vol. 5](../christmas-cafe-jazz-vol-5/)
 
 [Christmas Café Jazz Vol.7 →](../christmas-cafe-jazz-vol-7/)
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

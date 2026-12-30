@@ -3,7 +3,7 @@ title: "I Almost Called You"
 description: "On the last night of December, he takes the long way home, wondering whether to call someone he once loved."
 language: "en"
 original_language: "ko"
-date: "2026-12-28"
+date: "2026-12-28T07:44:47Z"
 tags: ["dear-december"]
 seo_title: "I Almost Called You | Dear December | Jovaris Audio"
 social_title: "I Almost Called You"
@@ -17,6 +17,7 @@ translation_reviewed: true
 type: "single"
 featured: true
 related_journal: "i-almost-called-you-mixing-en"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/QlYw3ABlyrY"}]
 ---
 
 *Dear December #01 · English*
@@ -52,3 +53,6 @@ A New Year's greeting gives him a reason to get in touch without having to expla
 - Duration　4:22
 - Lyrics　English
 - Produced by Jovaris Audio
+
+
+[Official series playlist](../dear-december-en/)

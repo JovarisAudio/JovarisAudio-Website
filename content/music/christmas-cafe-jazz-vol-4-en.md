@@ -5,7 +5,7 @@ description: "Christmas Café Jazz Vol. 4: three tracks mixed in Pro Tools from 
 draft: false
 language: "en"
 original_language: "ko"
-type: "playlist"
+type: "album"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/journal/focusrite-sc-christmas-cafe-jazz-vol-4/santa-coffee.png"
 cover_alt: "Santa sipping coffee outside a café as two people walk by on a snowy street"
@@ -24,3 +24,6 @@ Christmas Café Jazz Vol. 4: three tracks mixed in Pro Tools from Suno stems, br
 [Vol. 1–3 · Listen to the first nine tracks](https://youtu.be/IaSmKzEW_RM)
 
 [Nine-track collection](../christmas-cafe-jazz-nine-tracks-en/)
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

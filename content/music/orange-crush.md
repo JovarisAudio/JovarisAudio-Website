@@ -6,8 +6,8 @@ language: "ko"
 original_language: "ko"
 description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
 tags: ["orange-crush"]
-cover: "/images/music/orange-crush/kangaroo-comic.png"
-cover_alt: "버건디 정장과 금빛 안경을 쓴 캥거루, 빨간 복싱 글러브와 로맨스를 담은 사선 네 컷 코믹북 이미지"
+cover: "/images/music/playlists/orange-crush.webp"
+cover_alt: "Orange Crush 공식 YouTube 재생목록의 캥거루 코믹북 커버"
 seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
 social_title: "Orange Crush"
@@ -15,6 +15,7 @@ social_description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Te
 type: "playlist"
 featured: true
 related_journal: "orange-crush-kangaroo-lemonade"
+streaming: [{"label": "YouTube 재생목록", "url": "https://www.youtube.com/playlist?list=PLMYYhMKaSHgQ"}]
 ---
 
 조금 장난스러운 사랑 노래들을 모았습니다.
@@ -42,3 +43,15 @@ YouTube 공개일: 2026-12-22 · 사이트 게시일: 2026-12-22
 - DAW — Pro Tools
 - Visuals — AI generated
 - Video Editing — DaVinci Resolve
+
+
+## 수록 영상
+
+Shorts와 합본을 포함한 공개 영상 수이며, 고유 곡 수와 다릅니다.
+
+1. [시선은 뒤로 하고, 내 길만 걷는다 🥊 섹시걸 캥거루 | Orange Crush](https://youtu.be/MFOieoIatvY)
+2. [You’re Lemonade, I’m Ssanghwa Tea 🍋 너는 레모네이드 나는 쌍화차 #Shorts](https://youtu.be/5RrhPi22d84)
+3. [Big hips, big jump, big attitude 🥊 Sexy Girl Kangaroo #Shorts](https://youtu.be/z5fMj17P3-4)
+4. [You’re Lemonade, I’m Ssanghwa Tea 🍋 레모네이드와 쌍화차 | Orange Crush](https://youtu.be/U8capdRZucc) · [음악 페이지](../orange-crush-lemonade-ssanghwa-tea/)
+5. [뒤를 보면? 투펀치 🥊 섹시걸 캥거루 (Korean Ver.) | Orange Crush](https://youtu.be/Fp_-g7u9OR8) · [음악 페이지](../orange-crush-sexy-girl-kangaroo-korean/)
+6. [She’s Got a Pouch and a Punch 🥊 Sexy Girl Kangaroo | Orange Crush](https://youtu.be/BaFsk1Kv0ng) · [음악 페이지](../orange-crush-sexy-girl-kangaroo/)

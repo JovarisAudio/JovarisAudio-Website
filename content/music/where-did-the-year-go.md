@@ -3,7 +3,7 @@ title: "Where Did the Year Go?"
 description: "바쁜 한 해를 보내고 집에 돌아와 문득 떠오른 질문. 조바리스 오디오의 Dear December 세 번째 곡을 영어 가사 자막과 함께 듣습니다."
 language: "ko"
 original_language: "ko"
-date: "2026-12-29"
+date: "2026-12-29T12:50:46Z"
 tags: ["dear-december"]
 seo_title: "Where Did the Year Go? | 연말에 듣는 노래 · Jovaris Audio"
 social_title: "Where Did the Year Go?"
@@ -15,6 +15,7 @@ draft: false
 type: "single"
 featured: true
 related_journal: "dear-december-02-03-downmixer"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/kbtRdPYs_Vc"}]
 ---
 
 Dear December #03 · Jovaris Audio
@@ -43,3 +44,6 @@ Can wait
 [두 곡 작업기](https://jovarisaudio.github.io/JovarisAudio-Website/journal/dear-december-02-03-downmixer/)
 
 [#01 I Almost Called You](https://jovarisaudio.github.io/JovarisAudio-Website/music/i-almost-called-you/)
+
+
+[공식 시리즈 재생목록](../dear-december/)

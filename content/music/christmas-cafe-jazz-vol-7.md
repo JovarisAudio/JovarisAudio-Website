@@ -1,7 +1,7 @@
 ---
 title: "Christmas Around the Corner | Christmas Café Jazz Vol.7"
 description: "눈 내리는 몽마르트르의 산타와 함께하는 Christmas Café Jazz Vol.7. A Little Christmas Detour부터 Christmas Swing in Montmartre까지 네 곡, 약 11분 43초."
-type: "playlist"
+type: "album"
 featured: true
 related_journal: "christmas-around-the-corner-vol-7"
 seo_title: "Christmas Around the Corner | Christmas Café Jazz Vol.7 | Jovaris Audio"
@@ -42,3 +42,6 @@ Mixing & Mastering by Jovaris Audio
 Artwork generated with AI
 
 [Christmas Café Jazz Vol.8 →](../christmas-cafe-jazz-vol-8/)
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

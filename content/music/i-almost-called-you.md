@@ -3,7 +3,7 @@ title: "I Almost Called You"
 description: "헤어진 연인에게 전화를 걸까 망설이며 평소보다 먼 길을 돌아 집으로 가는 12월의 마지막 밤."
 language: "ko"
 original_language: "ko"
-date: "2026-12-28"
+date: "2026-12-28T07:44:47Z"
 tags: ["dear-december"]
 seo_title: "I Almost Called You | Dear December | Jovaris Audio"
 social_title: "I Almost Called You"
@@ -15,6 +15,7 @@ draft: false
 type: "single"
 featured: true
 related_journal: "i-almost-called-you-mixing"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/QlYw3ABlyrY"}]
 ---
 
 *Dear December #01*
@@ -52,3 +53,6 @@ related_journal: "i-almost-called-you-mixing"
 - 재생시간　4분 22초
 - 가사　영어
 - 제작　Jovaris Audio
+
+
+[공식 시리즈 재생목록](../dear-december/)

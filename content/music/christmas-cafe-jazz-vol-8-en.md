@@ -2,7 +2,7 @@
 title: "One Last Christmas | Christmas Café Jazz Vol.8"
 subtitle: "One More, Santa!"
 description: "One Last Christmas closes Christmas Café Jazz with five tracks in 19:47. Volume 8 is the finale of the eight-volume, 28-track series."
-type: "playlist"
+type: "album"
 featured: true
 related_journal: "one-last-christmas-vol-8-en"
 seo_title: "One Last Christmas | Christmas Café Jazz Vol.8 | Jovaris Audio"
@@ -102,3 +102,6 @@ Produced by Jovaris Audio
 AI-generated artwork
 
 © 2026 Jovaris Audio
+
+
+[Official series playlist](../christmas-cafe-jazz-playlist-en/)

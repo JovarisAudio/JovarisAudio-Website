@@ -35,3 +35,6 @@ YouTube release: December 22, 2026 · Published on this site: December 22, 2026
 - DAW — Pro Tools
 - Visuals — AI generated
 - Video Editing — DaVinci Resolve
+
+
+[Official series playlist](../orange-crush-en/)

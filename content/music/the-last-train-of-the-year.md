@@ -3,7 +3,7 @@ title: "The Last Train of the Year"
 description: "올해 마지막 열차의 창가에서 집까지 남은 역을 센다. 조바리스 오디오의 연말 재즈 팝 시리즈 Dear December 네 번째 곡."
 language: "ko"
 original_language: "ko"
-date: "2026-12-30"
+date: "2026-12-30T14:19:40Z"
 tags: ["dear-december"]
 seo_title: "다들 초를 세고 나는 역을 센다 | The Last Train of the Year | Jovaris Audio"
 social_title: "The Last Train of the Year"
@@ -15,6 +15,7 @@ draft: false
 type: "single"
 featured: true
 related_journal: "dear-december-04-05-stereo-vocals"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/i2Xr-UEWIzo"}]
 ---
 
 Dear December #04
@@ -44,3 +45,6 @@ Suno 생성 음원 · 믹싱 Jovaris Audio
 [#03 Where Did the Year Go?](https://jovarisaudio.github.io/JovarisAudio-Website/music/where-did-the-year-go/)
 
 [#05 The Last Dance of December](https://jovarisaudio.github.io/JovarisAudio-Website/music/the-last-dance-of-december/)
+
+
+[공식 시리즈 재생목록](../dear-december/)

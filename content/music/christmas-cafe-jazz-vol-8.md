@@ -2,7 +2,7 @@
 title: "One Last Christmas | Christmas Café Jazz Vol.8"
 subtitle: "산타, 한 곡만 더!"
 description: "산타, 한 곡만 더! One Last Christmas는 다섯 곡, 19분 47초로 마무리하는 Christmas Café Jazz Vol.8입니다. 총 8편·중복 제외 28곡의 마지막 편."
-type: "playlist"
+type: "album"
 featured: true
 related_journal: "one-last-christmas-vol-8"
 seo_title: "산타, 한 곡만 더! | One Last Christmas | Christmas Café Jazz Vol.8 | Jovaris Audio"
@@ -112,3 +112,6 @@ Christmas Café Jazz는 총 8편, 중복을 제외한 28곡으로 마무리했�
 이미지 제작 · AI
 
 © 2026 Jovaris Audio
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

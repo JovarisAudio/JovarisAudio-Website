@@ -5,7 +5,7 @@ description: "Christmas Café Jazz Vol. 4 · 세 곡 모두 Suno에서 분리한
 draft: false
 language: "ko"
 original_language: "ko"
-type: "playlist"
+type: "album"
 tags: ["christmas-cafe-jazz"]
 cover: "/images/journal/focusrite-sc-christmas-cafe-jazz-vol-4/santa-coffee.png"
 cover_alt: "눈 내리는 거리의 카페에서 커피를 마시는 산타와 곁을 지나는 두 사람"
@@ -22,3 +22,6 @@ Christmas Café Jazz Vol. 4 · 세 곡 모두 Suno에서 분리한 스템을 Pro
 [Vol. 1–3 · 앞서 올린 아홉 곡 이어 듣기](https://youtu.be/IaSmKzEW_RM)
 
 [아홉 곡 모음 페이지](../christmas-cafe-jazz-nine-tracks/)
+
+
+[공식 시리즈 재생목록](../christmas-cafe-jazz-playlist/)

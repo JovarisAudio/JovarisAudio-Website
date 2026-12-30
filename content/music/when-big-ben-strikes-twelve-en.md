@@ -3,7 +3,7 @@ title: "When Big Ben Strikes Twelve"
 description: "A minute before midnight in London, a crowd gathers for the countdown. Listen to the second song in Dear December by Jovaris Audio."
 language: "en"
 original_language: "ko"
-date: "2026-12-29"
+date: "2026-12-29T12:46:40Z"
 tags: ["dear-december"]
 seo_title: "When Big Ben Strikes Twelve | London on New Year’s Eve · Jovaris Audio"
 social_title: "When Big Ben Strikes Twelve"
@@ -17,6 +17,7 @@ translation_reviewed: true
 type: "single"
 featured: true
 related_journal: "dear-december-02-03-downmixer-en"
+streaming: [{"label": "YouTube", "url": "https://youtu.be/7zEb83kApaM"}]
 ---
 
 Dear December #02 · Jovaris Audio
@@ -40,3 +41,6 @@ English lyrics · Music generated with Suno. Mixed by Jovaris Audio.
 [Read the Journal](https://jovarisaudio.github.io/JovarisAudio-Website/journal/dear-december-02-03-downmixer-en/)
 
 [#01 I Almost Called You](https://jovarisaudio.github.io/JovarisAudio-Website/music/i-almost-called-you-en/)
+
+
+[Official series playlist](../dear-december-en/)
