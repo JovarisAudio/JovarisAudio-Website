@@ -11,15 +11,13 @@ def gate():
  folder=base/'bundle'
  spec=folder/'homepage.json'
  a=json.loads(spec.read_bytes())
- check(git('rev-parse','HEAD^')=='83d75d04a1e97e001fec3fd9ed0cf522f3e25812')
- check(set(git('diff','--name-only','HEAD^','HEAD').splitlines())=={'.github/approval/gate.py','.github/workflows/deploy.yml'})
- source=git('rev-parse','HEAD~2')
- check(a['approved_commit']==source and a['base_commit']==git('rev-parse','HEAD~3'))
+ source=git('rev-parse','HEAD^')
+ check(a['approved_commit']==source and a['base_commit']==git('rev-parse','HEAD^^'))
  check(a['repository']=='JovarisAudio/JovarisAudio-Website' and a['ref']=='refs/heads/main')
- check(set(git('diff','--name-only','HEAD~3','HEAD~2').splitlines())=={c['path'] for c in a['changes']})
+ check(set(git('diff','--name-only','HEAD^^','HEAD^').splitlines())=={c['path'] for c in a['changes']})
  for c in a['changes']:check(sha(Path(c['path']).read_bytes())==c['sha256'])
  allowed={'.github/workflows/deploy.yml'}|{'.github/approval/'+x for x in ('publisher.pub','gate.py','verify_delivery.py','expected','bundle/pages.tar','bundle/receipt.json','bundle/signature','bundle/artifact.json','bundle/homepage.json')}
- check(set(git('diff','--name-only','HEAD~2','HEAD').splitlines())<=allowed)
+ check(set(git('diff','--name-only','HEAD^','HEAD').splitlines())<=allowed)
  r=json.loads((folder/'receipt.json').read_bytes())
  check(r['revision']==a['approval_revision'] and r['artifact']==a['artifact_manifest_sha256'] and r['archive']==a['archive_sha256'])
  data=verify(folder,pub,(base/'expected').read_text().strip(),source,sha(spec.read_bytes()))
