@@ -1,0 +1,8 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AnQXenContent from './AnQXenContent.astro';
+import source from '../data/anqxen/product.json';
+import copy from '../data/anqxen/copy.json';
+const {locale}=Astro.props;const product={...source,...source.localizations[locale]};
+---
+<Layout locale={locale} alternates={{en:'software/an-q-xen/',ko:'ko/software/an-q-xen/'}} title={copy[locale].seo_title+' | Jovaris Audio'} description={copy[locale].seo_description} exactTitle isContent socialImage="images/an-q-xen/dmg-light.png" structuredData={{'@context':'https://schema.org','@type':'SoftwareApplication',name:'An Q Xen',softwareVersion:'1.1.0',operatingSystem:'macOS',applicationCategory:'UtilitiesApplication',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'},downloadUrl:source.download.url}}><p class="eyebrow">Jovaris Audio / Software</p><h1>An Q Xen</h1><p class="lead">{product.description}</p><p class="meta">1.1.0 · Build 4 · Jovaris Audio</p><AnQXenContent {product} {locale}/></Layout>

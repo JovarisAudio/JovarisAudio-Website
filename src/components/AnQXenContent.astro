@@ -1,0 +1,6 @@
+---
+import copy from '../data/anqxen/copy.json';
+import ProductDownload from './ProductDownload.astro';
+const {locale,product}=Astro.props;const ko=locale==='ko';const base=import.meta.env.BASE_URL;
+---
+<article class="article" data-content><img src={base+'images/an-q-xen/dmg-light.png'} alt={ko?'실제 마운트한 An Q Xen DMG 설치 화면':'Actual mounted An Q Xen DMG installer'}/><p class="meta">{ko?'실제 DMG 화면 · 1.1.0 Build 4':'Actual DMG · 1.1.0 Build 4'}</p><div set:html={copy[locale].body}/><p>{ko?'다운로드 크기: 7,790,533바이트':'Download size: 7,790,533 bytes'}</p><ProductDownload {product} {locale}/><p><a href="https://github.com/JovarisAudio/AnQXen-Releases/releases/tag/v1.1.0">{ko?'공식 릴리스·체크섬·한영 README·기존 이용 조건':'Official release, checksum, bilingual README and existing license'}</a></p><p><a href={base+'journal/i-wish-finder-would-quit-too'+(ko?'':'-en')+'/'}>{ko?'개발기 · 파인더도 좀 꺼졌으면 좋겠다':'Journal · I Wish Finder Would Quit, Too'}</a></p></article>

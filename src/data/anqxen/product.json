@@ -1,0 +1,48 @@
+{
+  "id": "an-q-xen",
+  "title": "An Q Xen",
+  "version": "1.1.0",
+  "packageVersion": "1.1.0",
+  "build": 4,
+  "kind": "macos-apps",
+  "publication": "released",
+  "price": 0,
+  "description": "Press Command-Q in Finder to close regular Finder windows without quitting Finder.",
+  "localizations_reviewed": true,
+  "icon": "images/an-q-xen/cloak.png",
+  "platforms": [
+    {
+      "os": "macOS 15.8.4 · Apple M1 Pro (tested)",
+      "formats": [
+        "macOS app"
+      ],
+      "verified": true
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/an-q-xen/dmg-light.png",
+      "alt": "An Q Xen 실제 DMG 설치 화면 / Actual mounted DMG"
+    }
+  ],
+  "download": {
+    "url": "https://github.com/JovarisAudio/AnQXen-Releases/releases/download/v1.1.0/An-Q-Xen-1.1.0.dmg",
+    "sha256": "cd45c0bbefaba1c5d091c03cabb6176903629418bbafa14c1b8d6effe58f6926",
+    "visibility": "public",
+    "approved": true
+  },
+  "localizations": {
+    "ko": {
+      "description": "Finder에서 ⌘Q로 일반 창을 닫습니다. Finder는 계속 실행됩니다.",
+      "manual": "일반 Finder 창과 탭을 함께 닫고 정보 창은 남기는 무료 Mac 유틸리티. 설치와 자동화 권한, 사용 전 확인 사항을 안내합니다.",
+      "release": "An Q Xen 1.1.0 · Build 4",
+      "downloadNotice": "Apple 미공증 · ad-hoc 서명 · 첫 실행 차단 가능"
+    },
+    "en": {
+      "description": "Press Command-Q in Finder to close regular Finder windows without quitting Finder.",
+      "manual": "Close regular Finder windows and their tabs while leaving Get Info windows open. Installation, Automation access and limitations for this free Mac utility.",
+      "release": "An Q Xen 1.1.0 · Build 4",
+      "downloadNotice": "Not notarized by Apple · ad-hoc signed · macOS may block first launch."
+    }
+  }
+}

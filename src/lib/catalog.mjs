@@ -1,4 +1,6 @@
-import products from '../data/products.json' with {type:'json'};
+import existingProducts from '../data/products.json' with {type:'json'};
+import anqxen from '../data/anqxen/product.json' with {type:'json'};
+const products=[...existingProducts,anqxen];
 export function validateCatalog(items){
  const ids=new Set();let previews=0;
  for(const p of items){
