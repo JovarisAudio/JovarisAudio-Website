@@ -7,7 +7,7 @@ original_language: "ko"
 description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
 tags: ["orange-crush"]
 cover: "/images/music/playlists/orange-crush.webp"
-cover_alt: "Kangaroo comic-book cover of the official Orange Crush YouTube playlist"
+cover_alt: "Official Orange Crush playlist cover showing a woman in a red dress walking along a street"
 seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "A collection of playful love songs, starting with English and Korean versions of Sexy Girl Kangaroo and Lemonade & Ssanghwa Tea."
 social_title: "Orange Crush"

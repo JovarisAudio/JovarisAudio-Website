@@ -7,7 +7,7 @@ original_language: "ko"
 description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
 tags: ["orange-crush"]
 cover: "/images/music/playlists/orange-crush.webp"
-cover_alt: "Orange Crush 공식 YouTube 재생목록의 캥거루 코믹북 커버"
+cover_alt: "빨간 원피스를 입고 거리를 걷는 여성의 Orange Crush 공식 재생목록 대표 이미지"
 seo_title: "Orange Crush | Jovaris Audio"
 seo_description: "섹시걸 캥거루 한영 버전과 Lemonade & Ssanghwa Tea로 시작하는, 조금 장난스러운 사랑 노래 시리즈."
 social_title: "Orange Crush"
