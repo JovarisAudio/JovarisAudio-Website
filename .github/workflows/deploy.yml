@@ -1,54 +1,49 @@
-name: Deploy Pages
+name: Deploy verified Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  build:
+  verify:
+    if: github.repository == 'JovarisAudio/JovarisAudio-Website'
     runs-on: ubuntu-latest
+    outputs:
+      expiry: ${{ steps.gate.outputs.expiry }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          version: 11.19.0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: pnpm
-      - name: Set Pages address
-        shell: bash
-        run: |
-          owner="${GITHUB_REPOSITORY_OWNER,,}"
-          repo="${GITHUB_REPOSITORY#*/}"
-          echo "PUBLIC_SITE_URL=https://${owner}.github.io" >> "$GITHUB_ENV"
-          if [[ "${repo,,}" == "${owner}.github.io" ]]; then
-            echo "PUBLIC_BASE_PATH=/" >> "$GITHUB_ENV"
-          else
-            echo "PUBLIC_BASE_PATH=/${repo}/" >> "$GITHUB_ENV"
-          fi
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm test && pnpm build && pnpm qa
+          fetch-depth: 3
+          persist-credentials: false
+      - id: gate
         env:
-          ASTRO_TELEMETRY_DISABLED: 1
-          PUBLIC_SUPPORT_URL: ${{ vars.PUBLIC_SUPPORT_URL }}
-      - uses: actions/upload-pages-artifact@v3
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD^^)" = "$BEFORE"
+          python3 -I .github/approval/gate.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          path: dist
+          name: pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: verified/artifact.tar
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
   deploy:
-    needs: build
+    needs: verify
     permissions:
       pages: write
       id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    environment: github-pages
     steps:
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Check expiry
+        env:
+          EXPIRY: ${{ needs.verify.outputs.expiry }}
+        run: test "$(date +%s)" -lt "$EXPIRY"
+      - uses: actions/deploy-pages@v4
+        with:
+          artifact_name: pages-${{ github.run_id }}-${{ github.run_attempt }}
