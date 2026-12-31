@@ -1,7 +1,7 @@
 {
   "channel_id": "UCWXbVrw1ESgiotwmO4zOlnA",
   "public_inventory_complete": true,
-  "checked_at": "2026-12-31T06:55:09.274558+00:00",
+  "checked_at": "2026-12-31T12:05:38.394178+00:00",
   "playlists": [
     {
       "id": "PLJSvpJS1_y3A",
@@ -25,6 +25,16 @@
           "video_id": "zpa-TlH-Yrk",
           "title": "New Year’s Eve in Buenos Aires | Big Band Jazz · Swing Into 2027",
           "music_id": "new-years-eve-in-buenos-aires"
+        },
+        {
+          "video_id": "lhjwSOfGrAw",
+          "music_id": "havana-new-year-fiesta",
+          "title": "Havana New Year Fiesta | Latin Big Band Jazz · Swing Into 2027"
+        },
+        {
+          "video_id": "u-BpijAFh4Y",
+          "music_id": "new-years-dawn-in-oslo",
+          "title": "New Year’s Dawn in Oslo | Big Band Jazz at Daybreak · Swing Into 2027"
         }
       ]
     },
