@@ -1,7 +1,7 @@
 {
   "channel_id": "UCWXbVrw1ESgiotwmO4zOlnA",
   "public_inventory_complete": true,
-  "checked_at": "2026-12-31T03:35:15.831250+00:00",
+  "checked_at": "2026-12-31T06:55:09.274558+00:00",
   "playlists": [
     {
       "id": "PLJSvpJS1_y3A",
@@ -20,6 +20,11 @@
           "video_id": "zxZ1exMqJrg",
           "title": "파리에서 맞는 새해 | New Year’s Night in Paris · 빅밴드 재즈",
           "music_id": "new-years-night-in-paris"
+        },
+        {
+          "video_id": "zpa-TlH-Yrk",
+          "title": "New Year’s Eve in Buenos Aires | Big Band Jazz · Swing Into 2027",
+          "music_id": "new-years-eve-in-buenos-aires"
         }
       ]
     },

@@ -20,3 +20,5 @@ streaming: [{"label": "YouTube 재생목록", "url": "https://www.youtube.com/pl
 
 
 [작업기 읽기](../../journal/swing-into-2027-new-york-paris-mixing/)
+
+3. [New Year’s Eve in Buenos Aires](https://youtu.be/zpa-TlH-Yrk) · [Music](../new-years-eve-in-buenos-aires/)

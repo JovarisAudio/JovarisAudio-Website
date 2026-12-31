@@ -22,3 +22,5 @@ Instrumental big band jazz for the new year in five cities, beginning with New Y
 
 
 [Read the journal](../../journal/swing-into-2027-new-york-paris-mixing-en/)
+
+3. [New Year’s Eve in Buenos Aires](https://youtu.be/zpa-TlH-Yrk) · [Music](../new-years-eve-in-buenos-aires-en/)
