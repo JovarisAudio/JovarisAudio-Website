@@ -20,4 +20,4 @@ if(process.env.MUSIC_PUBLIC_INVENTORY){
  if(JSON.stringify(a)!==JSON.stringify(b))throw Error('공개 재생목록과 사이트 목록 불일치');
  for(const p of audit.playlists){const site=registry.playlists.find(s=>s.id===p.id);if(JSON.stringify(p.members.map(v=>v.contentDetails.videoId))!==JSON.stringify(site.items.map(v=>v.video_id)))throw Error('공개 재생목록 순서·수록 영상 불일치 '+p.id);}
 }
-console.log('PASS: 메인 대표/카드·Featured·Archive·재생목록3개·수록 영상58개·한영 Journal·사이트맵');
+console.log('PASS: 메인 대표/카드·Featured·Archive·재생목록 '+registry.playlists.length+'개·수록 영상 '+registry.playlists.reduce((n,p)=>n+p.items.length,0)+'개·한영 Journal·사이트맵');

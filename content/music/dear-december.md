@@ -27,3 +27,5 @@ Shorts와 합본을 포함한 공개 영상 수이며, 고유 곡 수와 다릅�
 5. [왜 혼자 왔는지는 묻지 않았다 | The Last Dance of December · 연말 재즈 왈츠](https://youtu.be/sBo6ZPjL0yI) · [음악 페이지](../the-last-dance-of-december/)
 
 [관련 작업기](../../journal/dear-december-04-05-stereo-vocals/)
+
+6. [12월 31일에 듣는 연말 재즈 플레이리스트 | Dear December 5곡 연속 듣기](https://youtu.be/Tn4-crT2bWs)

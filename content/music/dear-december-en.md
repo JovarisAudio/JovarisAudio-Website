@@ -29,3 +29,5 @@ This is a count of public videos, including Shorts and compilations, rather than
 5. [왜 혼자 왔는지는 묻지 않았다 | The Last Dance of December · 연말 재즈 왈츠](https://youtu.be/sBo6ZPjL0yI) · [Music page](../the-last-dance-of-december-en/)
 
 [Related journal](../../journal/dear-december-04-05-stereo-vocals-en/)
+
+6. [12월 31일에 듣는 연말 재즈 플레이리스트 | Dear December 5곡 연속 듣기](https://youtu.be/Tn4-crT2bWs)

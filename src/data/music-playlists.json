@@ -1,8 +1,28 @@
 {
   "channel_id": "UCWXbVrw1ESgiotwmO4zOlnA",
   "public_inventory_complete": true,
-  "checked_at": "2026-12-30T19:41:57.077008+00:00",
+  "checked_at": "2026-12-31T03:35:15.831250+00:00",
   "playlists": [
+    {
+      "id": "PLJSvpJS1_y3A",
+      "music_id": "swing-into-2027",
+      "title": "Swing Into 2027",
+      "url": "https://www.youtube.com/playlist?list=PLJSvpJS1_y3A",
+      "thumbnail_source": "https://i.ytimg.com/vi/6SoXJ04WYsM/hqdefault.jpg",
+      "cover": "/images/music/swing-into-2027/new-york.webp",
+      "items": [
+        {
+          "video_id": "6SoXJ04WYsM",
+          "title": "새해 첫 곡은 뉴욕에서 | New York New Year Swing · 빅밴드 스윙 재즈",
+          "music_id": "new-york-new-year-swing"
+        },
+        {
+          "video_id": "zxZ1exMqJrg",
+          "title": "파리에서 맞는 새해 | New Year’s Night in Paris · 빅밴드 재즈",
+          "music_id": "new-years-night-in-paris"
+        }
+      ]
+    },
     {
       "id": "PLL3uffSpcMyo",
       "music_id": "dear-december",
@@ -35,6 +55,10 @@
           "video_id": "sBo6ZPjL0yI",
           "title": "왜 혼자 왔는지는 묻지 않았다 | The Last Dance of December · 연말 재즈 왈츠",
           "music_id": "the-last-dance-of-december"
+        },
+        {
+          "video_id": "Tn4-crT2bWs",
+          "title": "12월 31일에 듣는 연말 재즈 플레이리스트 | Dear December 5곡 연속 듣기"
         }
       ]
     },
