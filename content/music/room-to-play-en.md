@@ -22,3 +22,5 @@ The first three Room to Play sessions: Five Ways Home, Walking on Ivory and Reed
 3. [Reed Between the Lines](https://youtu.be/h6V3XEH0OHU) · [Music](../reed-between-the-lines-en/)
 
 [Read the journal](../../journal/fewer-instruments-more-work-en/)
+
+4. [With All Due Respect](https://youtu.be/J9qK25IZnL0) · [Music](../with-all-due-respect-en/)
