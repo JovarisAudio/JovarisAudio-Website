@@ -1,8 +1,33 @@
 {
   "channel_id": "UCWXbVrw1ESgiotwmO4zOlnA",
   "public_inventory_complete": true,
-  "checked_at": "2026-12-31T12:05:38.394178+00:00",
+  "checked_at": "2027-01-01T09:12:17.382711+00:00",
   "playlists": [
+    {
+      "id": "PLYGNfvZYnagc",
+      "music_id": "room-to-play",
+      "title": "Room to Play | Jazz Sessions",
+      "url": "https://www.youtube.com/playlist?list=PLYGNfvZYnagc",
+      "cover": "/images/music/room-to-play/five-ways-home.webp",
+      "thumbnail_source": "https://i.ytimg.com/vi/swWc5x5M5JY/hqdefault.jpg",
+      "items": [
+        {
+          "video_id": "swWc5x5M5JY",
+          "title": "Five Ways Home | Jazz Octet | Room to Play 01",
+          "music_id": "five-ways-home"
+        },
+        {
+          "video_id": "tbCoJcTcyls",
+          "title": "Walking on Ivory | Acoustic Piano Trio | Room to Play 02",
+          "music_id": "walking-on-ivory"
+        },
+        {
+          "video_id": "h6V3XEH0OHU",
+          "title": "Reed Between the Lines | Clarinet Jazz | Room to Play 03",
+          "music_id": "reed-between-the-lines"
+        }
+      ]
+    },
     {
       "id": "PLJSvpJS1_y3A",
       "music_id": "swing-into-2027",
@@ -28,13 +53,17 @@
         },
         {
           "video_id": "lhjwSOfGrAw",
-          "music_id": "havana-new-year-fiesta",
-          "title": "Havana New Year Fiesta | Latin Big Band Jazz · Swing Into 2027"
+          "title": "Havana New Year Fiesta | Latin Big Band Jazz · Swing Into 2027",
+          "music_id": "havana-new-year-fiesta"
         },
         {
           "video_id": "u-BpijAFh4Y",
-          "music_id": "new-years-dawn-in-oslo",
-          "title": "New Year’s Dawn in Oslo | Big Band Jazz at Daybreak · Swing Into 2027"
+          "title": "New Year’s Dawn in Oslo | Big Band Jazz at Daybreak · Swing Into 2027",
+          "music_id": "new-years-dawn-in-oslo"
+        },
+        {
+          "video_id": "Y1B1BXrjYtg",
+          "title": "Happy New Year 2027! 🎷 Big Band Jazz | Swing Into 2027 – Full Album"
         }
       ]
     },

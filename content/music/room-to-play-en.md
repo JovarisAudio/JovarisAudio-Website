@@ -1,0 +1,24 @@
+---
+title: "Room to Play | Jazz Sessions"
+description: "The first three Room to Play sessions: Five Ways Home, Walking on Ivory and Reed Between the Lines."
+date: "2027-01-01"
+draft: false
+language: "en"
+original_language: "ko"
+type: "playlist"
+tags: ["room-to-play"]
+cover: "/images/music/room-to-play/five-ways-home.webp"
+cover_alt: "Five Ways Home — Room to Play"
+related_journal: "fewer-instruments-more-work-en"
+streaming: [{"label": "YouTube playlist", "url": "https://www.youtube.com/playlist?list=PLYGNfvZYnagc"}]
+translation_of: "room-to-play"
+translation_reviewed: true
+---
+
+The first three Room to Play sessions: Five Ways Home, Walking on Ivory and Reed Between the Lines.
+
+1. [Five Ways Home](https://youtu.be/swWc5x5M5JY) · [Music](../five-ways-home-en/)
+2. [Walking on Ivory](https://youtu.be/tbCoJcTcyls) · [Music](../walking-on-ivory-en/)
+3. [Reed Between the Lines](https://youtu.be/h6V3XEH0OHU) · [Music](../reed-between-the-lines-en/)
+
+[Read the journal](../../journal/fewer-instruments-more-work-en/)

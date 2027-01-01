@@ -26,3 +26,5 @@ All five tracks are now available, closing with New Year’s Dawn in Oslo.
 5. [New Year’s Dawn in Oslo](https://youtu.be/u-BpijAFh4Y) · [Music](../new-years-dawn-in-oslo-en/)
 
 [Read the journal](../../journal/swing-into-2027-havana-oslo-mixing-en/)
+
+[Happy New Year 2027! 🎷 Big Band Jazz | Swing Into 2027 – Full Album](https://youtu.be/Y1B1BXrjYtg)

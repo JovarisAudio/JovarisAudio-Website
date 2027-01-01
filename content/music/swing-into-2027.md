@@ -24,3 +24,5 @@ streaming: [{"label": "YouTube 재생목록", "url": "https://www.youtube.com/pl
 5. [New Year’s Dawn in Oslo](https://youtu.be/u-BpijAFh4Y) · [Music](../new-years-dawn-in-oslo/)
 
 [작업기 읽기](../../journal/swing-into-2027-havana-oslo-mixing/)
+
+[Happy New Year 2027! 🎷 Big Band Jazz | Swing Into 2027 – Full Album](https://youtu.be/Y1B1BXrjYtg)
