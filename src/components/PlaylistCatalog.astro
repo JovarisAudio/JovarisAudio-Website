@@ -1,0 +1,29 @@
+---
+import {playlistCatalog} from '../lib/playlist-catalog.mjs';
+import {entryInLanguage} from '../lib/content-language.mjs';
+const {locale='en',entries,index,compact=false}=Astro.props;
+const ko=locale==='ko';
+const catalog=playlistCatalog(entries);
+const base=import.meta.env.BASE_URL;
+---
+<section class="section playlist-catalog" id="playlists" aria-labelledby="playlist-heading">
+ <div class="section-head"><h2 id="playlist-heading">{ko?'플레이리스트':'Playlists'}</h2>{compact&&<a href={`${base}${ko?'ko/':''}music/#playlists`}>{ko?'플레이리스트 둘러보기 →':'Explore playlists →'}</a>}</div>
+ <div class="playlist-catalog-grid">
+ {catalog.map(p=><article data-series-id={p.series_id} class="playlist-catalog-card">
+  {p.cover ? <a href={p.list?`${base}music/${entryInLanguage(entries.find(e=>e.id===p.music_id),index,locale).id}/`:`#${p.series_id}-info`} data-playlist-event="playlist_select" data-series={p.series_id}><img src={`${base}${p.cover}-960.webp`} srcset={[480,960,1600].map(w=>`${base}${p.cover}-${w}.webp ${w}w`).join(', ')} sizes="(min-width:1200px) 25vw, (min-width:700px) 50vw, 100vw" width="1600" height="900" alt={ko?p.alt_ko:p.alt_en} loading="lazy"/></a> : <div class="cover-pending">{ko?'확정 원본 대조 중':'Approved artwork being verified'}</div>}
+  <div class="playlist-copy"><h3>{p.title}</h3><p>{ko?p.description_ko:p.description_en}</p>
+  {p.list?<><p class="meta">{ko?`사이트 등록곡 ${p.trackCount}곡 · YouTube 영상 ${p.videoCount}개`:`${p.trackCount} tracks on site · ${p.videoCount} YouTube videos`}</p><a href={`${base}music/${entryInLanguage(entries.find(e=>e.id===p.music_id),index,locale).id}/`} data-playlist-event="playlist_select" data-series={p.series_id}>{ko?'수록곡과 작업기 →':'Tracks & journals →'}</a>{!compact&&<details id={`${p.series_id}-info`}><summary>{ko?'수록곡 보기':'Show tracks'}</summary><ul>{p.tracks.map(t=><li><a data-playlist-event="playlist_track_select" data-series={p.series_id} href={`${base}music/${entryInLanguage(t.entry,index,locale).id}/`}>{entryInLanguage(t.entry,index,locale).data.title}</a></li>)}</ul><a href={p.list.url} data-series={p.series_id} data-playlist-event="playlist_youtube_click" rel="noopener noreferrer" target="_blank">{ko?'YouTube 재생목록 ↗':'YouTube playlist ↗'}</a></details>}</>:<p class="meta" id={`${p.series_id}-info`}>{ko?'수록곡 준비 중':'Tracks coming later'}</p>}
+  </div>
+ </article>)}
+ </div>
+</section>
+<style>
+.playlist-catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.2rem 1.4rem}.playlist-catalog-card{min-width:0}.playlist-catalog-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:3px;background:#182b38}.playlist-copy{padding:.8rem 0}.playlist-copy h3{margin:0 0 .3rem;font-size:1.14rem}.playlist-copy p{margin:.3rem 0 .6rem}.playlist-copy .meta{font-size:.8rem}.playlist-copy a{font-size:.9rem}.playlist-copy summary{cursor:pointer;padding:.7rem 0}.playlist-copy ul{padding-left:1.2rem}.cover-pending{aspect-ratio:16/9;display:grid;place-content:center;border:1px dashed #a7a49c;font-size:.8rem;color:#606e76}.playlist-catalog-card a:focus-visible,summary:focus-visible{outline:3px solid #936e2a;outline-offset:4px}@media(max-width:1199px){.playlist-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:599px){.playlist-catalog-grid{grid-template-columns:1fr;gap:1.3rem}}
+</style>
+<script>
+const emit=(name:string,series:string)=>{try{if(localStorage.getItem('jovaris-analytics-consent')!=='granted')return;}catch{return;}const w=window as typeof window & {gtag?:(...args:unknown[])=>void};w.gtag?.('event',name,{series_id:series});};
+document.querySelectorAll<HTMLElement>('[data-playlist-event]').forEach(a=>a.addEventListener('click',()=>emit(a.dataset.playlistEvent!,a.dataset.series!)));
+const viewed=new Set<string>();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;const id=(e.target as HTMLElement).dataset.seriesId!;if(!viewed.has(id)){viewed.add(id);emit('playlist_view',id);}observer.unobserve(e.target);}),{threshold:.5});
+document.querySelectorAll('[data-series-id]').forEach(e=>observer.observe(e));
+</script>

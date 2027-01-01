@@ -1,0 +1,98 @@
+[
+  {
+    "series_id": "room_to_play",
+    "title": "Room to Play",
+    "description_ko": "재즈·즉흥연주",
+    "description_en": "Jazz & improvisation",
+    "music_id": "room-to-play",
+    "cover": "images/playlists/room_to_play",
+    "cover_hash": "1dc540076a69a3c038e91de78d90dce9bd63eeb28bebf69d52afac0e4111b5ef",
+    "sort_order": 1,
+    "alt_ko": "Room to Play 플레이리스트 대표 이미지",
+    "alt_en": "Room to Play playlist artwork"
+  },
+  {
+    "series_id": "quiet_hustle",
+    "title": "Quiet Hustle",
+    "description_ko": "Jazz Lo-Fi Hip-Hop",
+    "description_en": "Jazz Lo-Fi Hip-Hop",
+    "music_id": null,
+    "cover": "images/playlists/quiet_hustle",
+    "cover_hash": "e283213c63a2050a0bec7b61e1a81e516ed7ffbbca71b082fad4ece6d5610053",
+    "sort_order": 2,
+    "alt_ko": "Quiet Hustle 플레이리스트 대표 이미지",
+    "alt_en": "Quiet Hustle playlist artwork"
+  },
+  {
+    "series_id": "neon_drive",
+    "title": "Neon Drive",
+    "description_ko": "야간 드라이브·일렉트로닉",
+    "description_en": "Night drives & electronic",
+    "music_id": null,
+    "cover": "images/playlists/neon_drive",
+    "cover_hash": "bfa4870451f3bef276b43bef4637281fb76c65c6b52b0e694c909333ccf4330b",
+    "sort_order": 3,
+    "alt_ko": "보랏빛 야경과 젖은 고가도로가 있는 Neon Drive 대표 이미지",
+    "alt_en": "Neon Drive artwork with purple city lights and a wet elevated road"
+  },
+  {
+    "series_id": "sunroof_drive",
+    "title": "Sunroof Drive",
+    "description_ko": "주간 드라이브·시티팝",
+    "description_en": "Daytime drives & city pop",
+    "music_id": null,
+    "cover": "images/playlists/sunroof_drive",
+    "cover_hash": "d9acce2c0b0c5ff3fe3d848247391023eb0dc0a56daa09e7ac537f2caee9add4",
+    "sort_order": 4,
+    "alt_ko": "Sunroof Drive 플레이리스트 대표 이미지",
+    "alt_en": "Sunroof Drive playlist artwork"
+  },
+  {
+    "series_id": "you_home",
+    "title": "You Home?",
+    "description_ko": "늦은 밤의 위로와 그리움",
+    "description_en": "Late-night comfort & longing",
+    "music_id": null,
+    "cover": "images/playlists/you_home",
+    "cover_hash": "5cbcea78de2f8164aea42e6a02accd968eaefd4c608a564b730c1be56b5bf564",
+    "sort_order": 5,
+    "alt_ko": "You Home? 플레이리스트 대표 이미지",
+    "alt_en": "You Home? playlist artwork"
+  },
+  {
+    "series_id": "open_air",
+    "title": "Open Air",
+    "description_ko": "앰비언트",
+    "description_en": "Ambient",
+    "music_id": null,
+    "cover": "images/playlists/open_air",
+    "cover_hash": "f882ea4091bcc7abdffc3ad28280d27a40857dfbc59f48dc6a3400d9fa2641b7",
+    "sort_order": 6,
+    "alt_ko": "Open Air 플레이리스트 대표 이미지",
+    "alt_en": "Open Air playlist artwork"
+  },
+  {
+    "series_id": "life_apparently",
+    "title": "Life, Apparently",
+    "description_ko": "일상과 자조적 유머",
+    "description_en": "Everyday life & self-deprecating humour",
+    "music_id": null,
+    "cover": "images/playlists/life_apparently",
+    "cover_hash": "466116262e0fa060fa093f58f6e111879bd8cdaa4a8fefa0a5eff7ac5670a13b",
+    "sort_order": 7,
+    "alt_ko": "Life, Apparently 플레이리스트 대표 이미지",
+    "alt_en": "Life, Apparently playlist artwork"
+  },
+  {
+    "series_id": "orange_crush",
+    "title": "Orange Crush",
+    "description_ko": "남녀 듀엣·로맨스",
+    "description_en": "Duets & romance",
+    "music_id": "orange-crush",
+    "cover": "images/playlists/orange_crush",
+    "cover_hash": "a0248016093eefd28a16286fb30a697bbb023ca0ac450ebdd1eabc768e48d6ac",
+    "sort_order": 8,
+    "alt_ko": "Orange Crush 플레이리스트 대표 이미지",
+    "alt_en": "Orange Crush playlist artwork"
+  }
+]
