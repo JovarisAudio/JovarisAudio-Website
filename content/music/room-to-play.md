@@ -26,3 +26,5 @@ Room to Play의 첫 세 곡: Five Ways Home, Walking on Ivory, Reed Between the 
 5. [Hello, 1927](https://youtu.be/3ugvaj7HYmI) · [Music](../hello-1927/)
 
 6. [I'm the Lead, Actually](https://youtu.be/cRitABdeGqE) · [Music](../im-the-lead-actually/)
+
+7. [Give the Cornet a Chance](https://youtu.be/UzusWgbEmNA) · [Music](../give-the-cornet-a-chance/)
