@@ -30,3 +30,7 @@ The first three Room to Play sessions: Five Ways Home, Walking on Ivory and Reed
 6. [I'm the Lead, Actually](https://youtu.be/cRitABdeGqE) · [Music](../im-the-lead-actually-en/)
 
 7. [Give the Cornet a Chance](https://youtu.be/UzusWgbEmNA) · [Music](../give-the-cornet-a-chance-en/)
+
+8. [Bowing into New Orleans](https://youtu.be/_U8WhTOO7Qw) · [Music](../bowing-into-new-orleans-en/)
+
+9. [All Talk, All Swing](https://youtu.be/Bu7yCFYKH_k) · [Music](../all-talk-all-swing-en/)
