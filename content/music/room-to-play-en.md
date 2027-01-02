@@ -24,3 +24,7 @@ The first three Room to Play sessions: Five Ways Home, Walking on Ivory and Reed
 [Read the journal](../../journal/fewer-instruments-more-work-en/)
 
 4. [With All Due Respect](https://youtu.be/J9qK25IZnL0) · [Music](../with-all-due-respect-en/)
+
+5. [Hello, 1927](https://youtu.be/3ugvaj7HYmI) · [Music](../hello-1927-en/)
+
+6. [I'm the Lead, Actually](https://youtu.be/cRitABdeGqE) · [Music](../im-the-lead-actually-en/)

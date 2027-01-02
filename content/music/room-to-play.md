@@ -22,3 +22,7 @@ Room to Play의 첫 세 곡: Five Ways Home, Walking on Ivory, Reed Between the 
 [작업기 읽기](../../journal/fewer-instruments-more-work/)
 
 4. [With All Due Respect](https://youtu.be/J9qK25IZnL0) · [Music](../with-all-due-respect/)
+
+5. [Hello, 1927](https://youtu.be/3ugvaj7HYmI) · [Music](../hello-1927/)
+
+6. [I'm the Lead, Actually](https://youtu.be/cRitABdeGqE) · [Music](../im-the-lead-actually/)
